@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashaiman Hostels Inc. - Your Home Away From Home</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Ashaiman Hostels Inc.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#payment">Payment</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="carousel">
+            <!-- Carousel Slides -->
+            <div class="carousel-slide active">
+                <img src="./images/hostel-furniture-1.avif" alt="Modern hostel building exterior">
+            </div>
+            <div class="carousel-slide">
+                <img src="./images/Dorm-Bed-Carousel-4-1024x759.png" alt="Comfortable hostel room">
+            </div>
+            <div class="carousel-slide">
+                <img src="./images/Single-room.jpeg" alt="Student accommodation">
+            </div>
+            
+            <!-- Overlay with content -->
+            <div class="carousel-overlay">
+                <div class="hero-content">
+                    <h1>Welcome to Ashaiman Hostels Inc.</h1>
+                    <p>Your comfortable, affordable home away from home</p>
+                    <a href="#booking" class="cta-button">Book Your Room Today</a>
+                </div>
+            </div>
+            
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <span class="carousel-indicator active" data-slide="0"></span>
+                <span class="carousel-indicator" data-slide="1"></span>
+                <span class="carousel-indicator" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <main>
+        <section id="rooms" class="section">
+            <h2>Available Rooms</h2>
+            <div class="room-gallery">
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="./images/Single-room.jpeg" alt="Single room with bed and desk">
+                    </div>
+                    <div class="room-details">
+                        <h3>Single Room</h3>
+                        <div class="room-price">GHS 800/month</div>
+                        <ul class="room-features">
+                            <li>Private room for one person</li>
+                            <li>Comfortable single bed</li>
+                            <li>Study desk and chair</li>
+                            <li>Fan and lighting</li>
+                            <li>Free Wi-Fi access</li>
+                            <li>Shared bathroom facilities</li>
+                        </ul>
+                        <button class="book-btn" onclick="selectRoom('Single Room', 800)">Select This Room</button>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="./images/Dorm-Bed-Carousel-4-1024x759.png" alt="Shared room with bunk beds">
+                    </div>
+                    <div class="room-details">
+                        <h3>Shared Room</h3>
+                        <div class="room-price">GHS 500/month</div>
+                        <ul class="room-features">
+                            <li>Shared room for two people</li>
+                            <li>Bunk bed arrangement</li>
+                            <li>Individual storage space</li>
+                            <li>Fan and lighting</li>
+                            <li>Free Wi-Fi access</li>
+                            <li>Shared bathroom facilities</li>
+                        </ul>
+                        <button class="book-btn" onclick="selectRoom('Shared Room', 500)">Select This Room</button>
+                    </div>
+                </div>
+
+                <div class="room-card">
+                    <div class="room-image">
+                        <img src="./images/694533562.jpg" alt="Self-contained room with private facilities">
+                    </div>
+                    <div class="room-details">
+                        <h3>Self-Contained Room</h3>
+                        <div class="room-price">GHS 1,200/month</div>
+                        <ul class="room-features">
+                            <li>Private room with ensuite</li>
+                            <li>Private bathroom and toilet</li>
+                            <li>Mini kitchenette</li>
+                            <li>Air conditioning</li>
+                            <li>Free Wi-Fi access</li>
+                            <li>Premium furnishing</li>
+                        </ul>
+                        <button class="book-btn" onclick="selectRoom('Self-Contained Room', 1200)">Select This Room</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section section">
+            <h2>Our Facilities Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=1200&h=800&fit=crop')">
+                    <img src="./images/0154072F-01DA-4C3A-AB7E-BE9AAE02703E.webp" alt="Hostel exterior view">
+                    <div class="gallery-caption">Hostel Main Building</div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1522444690501-325c900aba26?w=1200&h=800&fit=crop')">
+                    <img src="./images/product-jpeg.jpg" alt="Common study area">
+                    <div class="gallery-caption">Study Area</div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1200&h=800&fit=crop')">
+                    <img src="./images/694533565.jpg" alt="Modern bathroom facilities">
+                    <div class="gallery-caption">Bathroom Facilities</div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&h=800&fit=crop')">
+                    <img src="./images/694533579.jpg" alt="Kitchen area">
+                    <div class="gallery-caption">Shared Kitchen</div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1609766857041-ed402ea8069a?w=1200&h=800&fit=crop')">
+                    <img src="./images/634799178.jpg" alt="Recreation room">
+                    <div class="gallery-caption">Recreation Room</div>
+                </div>
+                
+                <div class="gallery-item" onclick="openLightbox('https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1200&h=800&fit=crop')">
+                    <img src="./images/0154072F-01DA-4C3A-AB7E-BE9AAE02703E.webp" alt="Outdoor area">
+                    <div class="gallery-caption">Outdoor Relaxation Area</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox -->
+        <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+            <span class="lightbox-close">&times;</span>
+            <img id="lightbox-img" src="" alt="Full size image">
+        </div>
+
+        <section id="booking" class="section">
+            <h2>Book Your Room</h2>
+            <div class="booking-section">
+                <div id="statusMessage" class="status-message"></div>
+                <form id="bookingForm">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="roomType">Room Type *</label>
+                            <select id="roomType" name="roomType" required>
+                                <option value="">Select Room Type</option>
+                                <option value="single">Single Room - GHS 800/month</option>
+                                <option value="shared">Shared Room - GHS 500/month</option>
+                                <option value="self-contained">Self-Contained - GHS 1,200/month</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="moveInDate">Preferred Move-in Date *</label>
+                            <input type="date" id="moveInDate" name="moveInDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="duration">Duration of Stay *</label>
+                            <select id="duration" name="duration" required>
+                                <option value="">Select Duration</option>
+                                <option value="1">1 Month</option>
+                                <option value="3">3 Months</option>
+                                <option value="6">6 Months</option>
+                                <option value="12">1 Year</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="emergencyContact">Emergency Contact Name & Phone</label>
+                            <input type="text" id="emergencyContact" name="emergencyContact">
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="specialRequests">Special Requests or Comments</label>
+                            <textarea id="specialRequests" name="specialRequests" rows="4" placeholder="Any special requirements or additional information..."></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <button type="submit" class="submit-btn">Submit Booking Request</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <div></div>
+
+        <section id="payment" class="section">
+            <h2>Payment Instructions</h2>
+            <div class="payment-section">
+                <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem; color: #2c3e50;">
+                    Complete your booking by following these payment instructions:
+                </p>
+
+                <div class="payment-methods">
+                    <div class="payment-card">
+                        <div class="payment-icon">🏦</div>
+                        <h4>Bank Transfer</h4>
+                        <div class="payment-details">
+                            <p><strong>Bank:</strong> GCB Bank</p>
+                            <p><strong>Account Name:</strong> Ashaiman Hostels Inc.</p>
+                            <p><strong>Account Number:</strong> 1234567890</p>
+                            <p><strong>Branch:</strong> Ashaiman Main</p>
+                            <p><strong>Reference:</strong> Your full name + "Hostel Booking"</p>
+                        </div>
+                    </div>
+
+                    <div class="payment-card">
+                        <div class="payment-icon">📱</div>
+                        <h4>Mobile Money</h4>
+                        <div class="payment-details">
+                            <p><strong>MTN MoMo:</strong> 0244-123-456</p>
+                            <p><strong>Vodafone Cash:</strong> 0204-123-456</p>
+                            <p><strong>AirtelTigo Money:</strong> 0274-123-456</p>
+                            <p><strong>Name:</strong> Ashaiman Hostels</p>
+                            <p><strong>Reference:</strong> Your booking reference number</p>
+                        </div>
+                    </div>
+
+                    <div class="payment-card">
+                        <div class="payment-icon">🏢</div>
+                        <h4>Office Payment</h4>
+                        <div class="payment-details">
+                            <p><strong>Location:</strong> Ashaiman Municipal Assembly Area</p>
+                            <p><strong>Address:</strong> Ashaiman Middle East</p>
+                        </div>
+                    </section>
+
+                </div>
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <div class="footer-logo">Ashaiman Hostels Inc.</div>
+            <p class="footer-description">
+                Your comfortable, affordable home away from home in the heart of Ashaiman. 
+                We provide quality accommodation for students and working professionals.
+            </p>
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">🐦</a>
+                <a href="#" class="social-link">💼</a>
+            </div>
+        </div>
+
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms & Pricing</a></li>
+                <li><a href="#gallery">Photo Gallery</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#payment">Payment Methods</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Room Types</h3>
+            <ul class="footer-links">
+                <li><a href="#rooms">Single Room - GHS 800/month</a></li>
+                <li><a href="#rooms">Shared Room - GHS 500/month</a></li>
+                <li><a href="#rooms">Self-Contained - GHS 1,200/month</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h3>Contact Information</h3>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📍</span>
+                    <div>
+                        <strong>Address</strong>
+                        <p>Ashaiman Municipal Assembly Area<br>Ashaiman Middle East, Ghana</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📞</span>
+                    <div>
+                        <strong>Phone</strong>
+                        <p>+233 244 123 456<br>+233 244 123 457</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">✉️</span>
+                    <div>
+                        <strong>Email</strong>
+                        <p>info@ashaimanhostels.com<br>support@ashaimanhostels.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🕒</span>
+                    <div>
+                        <strong>Office Hours</strong>
+                        <p>Mon-Fri: 8:00 AM - 5:00 PM<br>Sat: 9:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <div class="footer-bottom-content">
+            <p>&copy; 2024 Ashaiman Hostels Inc. All rights reserved.</p>
+            <div class="footer-bottom-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Cookie Policy</a>
+            </div>
+        </div>
+    </div>
+</footer>
